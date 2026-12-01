@@ -159,8 +159,6 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
-<img width="1827" height="945" alt="Screenshot 2026-12-01 095329" src="https://github.com/user-attachments/assets/9141adc1-578e-42c4-b0e4-f24981e36319" />
-
 
 
 
